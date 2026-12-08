@@ -46,6 +46,14 @@
     {
       "source": "/clients/casadelagos/:path*",
       "destination": "https://algarve-property-guidebooks.vercel.app/clients/casadelagos/:path*"
+    },
+    {
+      "source": "/villamargarida",
+      "destination": "https://algarve-property-guidebooks.vercel.app/clients/villamargarida"
+    },
+    {
+      "source": "/clients/villamargarida/:path*",
+      "destination": "https://algarve-property-guidebooks.vercel.app/clients/villamargarida/:path*"
     }
   ]
 }
